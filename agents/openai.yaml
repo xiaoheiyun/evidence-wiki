@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Wiki"
+  short_description: "从任意领域知识库检索和综合证据，完成带来源的问答、总结与比较"
+  default_prompt: "使用 $evidence-wiki 从已配置的知识库查找依据并回答我的问题，标注来源和未知项。"
