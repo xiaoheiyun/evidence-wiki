@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo-loan",
+    "revision": "2",
+    "title": "虚构设备借用政策",
+    "text": "普通设备可借用七天。特殊设备须单独审批。",
+    "url": "https://example.invalid/policies/loan"
+  },
+  {
+    "id": "demo-return",
+    "revision": "1",
+    "title": "虚构设备归还说明",
+    "text": "归还设备时，请同时交回配件。",
+    "url": "https://example.invalid/policies/return"
+  }
+]
