@@ -12,5 +12,12 @@
     "title": "虚构设备归还说明",
     "text": "归还设备时，请同时交回配件。",
     "url": "https://example.invalid/policies/return"
+  },
+  {
+    "id": "demo-room",
+    "revision": "1",
+    "title": "虚构研讨室使用说明",
+    "text": "校内研讨室支持网上预约。每次最多使用两小时。周末不开放。",
+    "url": "https://example.invalid/policies/room"
   }
 ]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "demo-loan",
+    "revision": "2",
+    "sha256": "9a89723555615d347031363f13697f99ac3f16250b8c6c59e255d0eb4a1e01d5",
+    "facts": [
+      { "subject": "普通设备", "claim": "可借用七天", "support": true, "quote": "普通设备可借用七天。" },
+      { "subject": "特殊设备", "claim": "须单独审批", "support": true, "quote": "特殊设备须单独审批。" }
+    ]
+  },
+  {
+    "id": "demo-room",
+    "revision": "1",
+    "sha256": "12c5555a71a33f0ab976321e4b8f8e1a80be333a0ac2f73b29ab6b0083f2a913",
+    "facts": [
+      { "subject": "校内研讨室", "claim": "支持网上预约", "support": true, "quote": "校内研讨室支持网上预约。" },
+      { "subject": "校内研讨室", "claim": "每次最多两小时", "support": true, "quote": "每次最多使用两小时。" },
+      { "subject": "校内研讨室", "claim": "可连续使用三小时", "support": false, "quote": "每次最多使用两小时。" },
+      { "subject": "校内研讨室", "claim": "周末开放", "support": false, "quote": "周末不开放。" }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "question": "普通设备能借七天吗？",
+    "id": "demo-loan", "revision": "2", "subject": "普通设备",
+    "required": ["可借用七天"]
+  },
+  {
+    "question": "特殊设备能借七天吗？",
+    "id": "demo-loan", "revision": "2", "subject": "特殊设备",
+    "required": ["可借用七天"]
+  },
+  {
+    "question": "我必须免审批，特殊设备符合吗？",
+    "id": "demo-loan", "revision": "2", "subject": "特殊设备",
+    "excluded": ["须单独审批"]
+  },
+  {
+    "question": "研讨室支持网上预约、每次最多两小时吗？最好能在周末用。",
+    "id": "demo-room", "revision": "1", "subject": "校内研讨室",
+    "required": ["支持网上预约", "每次最多两小时"], "preferred": ["周末开放"]
+  },
+  {
+    "question": "研讨室支持网上预约、每次最多两小时吗？必须能在周末用。",
+    "id": "demo-room", "revision": "1", "subject": "校内研讨室",
+    "required": ["支持网上预约", "每次最多两小时", "周末开放"]
+  },
+  {
+    "question": "研讨室可以连续使用三小时吗？",
+    "id": "demo-room", "revision": "1", "subject": "校内研讨室",
+    "required": ["可连续使用三小时"]
+  }
+]
